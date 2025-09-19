@@ -1,0 +1,49 @@
+# EditorConfig is awesome: https://EditorConfig.org
+
+# top-most EditorConfig file
+root = true
+
+# All files
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# JavaScript, TypeScript, JSX, TSX files
+[*.{js,jsx,ts,tsx}]
+indent_style = tab
+tab_width = 4
+
+# JSON files
+[*.json]
+indent_style = tab
+tab_width = 4
+
+# CSS, SCSS, LESS files
+[*.{css,scss,less}]
+indent_style = tab
+tab_width = 4
+
+# HTML files
+[*.html]
+indent_style = tab
+tab_width = 4
+
+# Markdown files (preserve trailing whitespace for line breaks)
+[*.md]
+trim_trailing_whitespace = false
+
+# YAML files (typically use 2 spaces)
+[*.{yml,yaml}]
+indent_size = 2
+
+# Package files
+[package.json]
+indent_size = 2
+
+# Config files that commonly use 2 spaces
+[*.{json,yml,yaml}]
+indent_size = 2
